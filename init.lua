@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 vim.g.base46_cache = vim.fn.stdpath "data" .. "/nvchad/base46/"
 vim.g.mapleader = " "
 
@@ -37,3 +38,8 @@ require "nvchad.autocmds"
 vim.schedule(function()
   require "mappings"
 end)
+=======
+require("amine.core")
+require("amine.lazy")
+
+>>>>>>> 010dde7 (i forgor)
